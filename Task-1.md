@@ -20,7 +20,7 @@ No dependency version were specified in the original article, which caused error
 
 This is due to versions of tensorflow more recent than 2.15 using keras version 2 instead of version 3, this being the model introducing the LSTM library.\
 Setting the tensorflow version to 2.15 removed the error.\
-https://keras.io/getting_started/\
+https://keras.io/getting_started/ \
 ![image](media/keras_version.png)
 
 The model was then able to train for up to 500 epocs. At around 80, the loss was incredibly tiny and negligable, indicating a high accuracy, therefore training was halted.\
